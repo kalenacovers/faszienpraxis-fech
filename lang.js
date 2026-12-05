@@ -164,7 +164,6 @@
 
     // Zusatzleistungen
     'Zusatzleistungen': { en: 'Add-ons', ru: 'Дополнительные услуги', it: 'Servizi aggiuntivi', es: 'Servicios adicionales', fr: 'Prestations complémentaires' },
-    'Zubuchbar zu jeder Behandlung': { en: 'Can be added to any treatment', ru: 'Можно добавить к любому сеансу', it: 'Aggiungibile a ogni trattamento', es: 'Se puede añadir a cualquier tratamiento', fr: 'À ajouter à chaque séance' },
     'Glas-Schröpfen': { en: 'Glass cupping', ru: 'Баночный массаж', it: 'Coppettazione in vetro', es: 'Ventosas de vidrio', fr: 'Ventouses en verre' },
     'Reizstrom': { en: 'Electrical stimulation', ru: 'Электростимуляция', it: 'Elettrostimolazione', es: 'Electroestimulación', fr: 'Électrostimulation' },
     'Kinesio-Taping': { en: 'Kinesio taping', ru: 'Кинезиотейпирование', it: 'Kinesio taping', es: 'Kinesiotaping', fr: 'Kinesio taping' },
@@ -178,6 +177,22 @@
     'Sauerstoff & Nährstoffe': { en: 'Oxygen & nutrients', ru: 'Кислород и питательные вещества', it: 'Ossigeno e nutrienti', es: 'Oxígeno y nutrientes', fr: 'Oxygène & nutriments' },
     'Oberflächliche Spannung lösen': { en: 'Release surface tension', ru: 'Снять поверхностное напряжение', it: 'Sciogliere le tensioni superficiali', es: 'Liberar la tensión superficial', fr: 'Relâcher les tensions superficielles' },
     'Regeneration unterstützen': { en: 'Support recovery', ru: 'Поддержать восстановление', it: 'Favorire la rigenerazione', es: 'Favorecer la recuperación', fr: 'Favoriser la récupération' },
+    // Reizstrom
+    '<em>Reizstrom.</em>': { en: '<em>Electrical stimulation.</em>', ru: '<em>Электростимуляция.</em>', it: '<em>Elettrostimolazione.</em>', es: '<em>Electroestimulación.</em>', fr: '<em>Électrostimulation.</em>' },
+    'Sanfte elektrische Impulse über Elektroden auf der Haut sprechen Muskulatur und Gewebe gezielt an. Eine wirkungsvolle Ergänzung, um verspannte Bereiche vor oder nach der Tiefengewebsarbeit zu lockern.': { en: 'Gentle electrical impulses delivered through electrodes on the skin target muscles and tissue. An effective complement for loosening tense areas before or after deep-tissue work.', ru: 'Мягкие электрические импульсы через электроды на коже целенаправленно воздействуют на мышцы и ткани. Эффективное дополнение, чтобы расслабить напряжённые участки до или после работы с глубокими тканями.', it: 'Delicati impulsi elettrici trasmessi tramite elettrodi sulla pelle agiscono in modo mirato su muscoli e tessuti. Un complemento efficace per sciogliere le zone tese prima o dopo il lavoro sui tessuti profondi.', es: 'Suaves impulsos eléctricos a través de electrodos sobre la piel actúan de forma específica sobre músculos y tejidos. Un complemento eficaz para soltar zonas tensas antes o después del trabajo de tejido profundo.', fr: 'De douces impulsions électriques transmises par des électrodes sur la peau ciblent les muscles et les tissus. Un complément efficace pour détendre les zones tendues avant ou après le travail des tissus profonds.' },
+    'Muskulatur aktivieren': { en: 'Activate muscles', ru: 'Активировать мышцы', it: 'Attivare la muscolatura', es: 'Activar la musculatura', fr: 'Activer les muscles' },
+    'Verspannungen lockern': { en: 'Loosen tension', ru: 'Снять напряжение', it: 'Sciogliere le tensioni', es: 'Soltar tensiones', fr: 'Détendre les tensions' },
+    'Durchblutung anregen': { en: 'Stimulate circulation', ru: 'Стимулировать кровообращение', it: 'Stimolare la circolazione', es: 'Estimular la circulación', fr: 'Stimuler la circulation' },
+    'Ergänzung zur Behandlung': { en: 'Complements the treatment', ru: 'Дополнение к сеансу', it: 'Complemento al trattamento', es: 'Complemento al tratamiento', fr: 'Complément à la séance' },
+
+    // Kinesio-Taping
+    'Kinesio-<em>Taping.</em>': { en: 'Kinesio <em>taping.</em>', ru: 'Кинезио<em>тейпирование.</em>', it: 'Kinesio <em>taping.</em>', es: 'Kinesio<em>taping.</em>', fr: 'Kinesio <em>taping.</em>' },
+    'Elastische Tapes werden gezielt entlang der Muskulatur aufgebracht und begleiten dich über mehrere Tage nach der Behandlung – sie geben Halt, ohne die Bewegung einzuschränken.': { en: 'Elastic tapes are applied precisely along the muscles and stay with you for several days after the treatment – they give support without restricting movement.', ru: 'Эластичные тейпы накладываются вдоль мышц и сопровождают вас несколько дней после сеанса – они дают поддержку, не ограничивая движения.', it: 'I tape elastici vengono applicati lungo la muscolatura e ti accompagnano per diversi giorni dopo il trattamento – danno sostegno senza limitare il movimento.', es: 'Las cintas elásticas se aplican a lo largo de la musculatura y te acompañan varios días después del tratamiento – dan soporte sin limitar el movimiento.', fr: 'Des bandes élastiques sont posées le long des muscles et vous accompagnent plusieurs jours après la séance – elles soutiennent sans limiter le mouvement.' },
+    'Wirkt über mehrere Tage': { en: 'Lasts several days', ru: 'Действует несколько дней', it: 'Agisce per più giorni', es: 'Actúa varios días', fr: 'Agit plusieurs jours' },
+    'Volle Bewegungsfreiheit': { en: 'Full freedom of movement', ru: 'Полная свобода движений', it: 'Piena libertà di movimento', es: 'Total libertad de movimiento', fr: 'Liberté de mouvement totale' },
+    'Halt für Muskeln & Gelenke': { en: 'Support for muscles & joints', ru: 'Поддержка мышц и суставов', it: 'Sostegno per muscoli e articolazioni', es: 'Soporte para músculos y articulaciones', fr: 'Maintien des muscles & articulations' },
+    'Unterstützt die Nachbehandlung': { en: 'Supports aftercare', ru: 'Поддерживает восстановление', it: 'Supporta il post-trattamento', es: 'Apoya el seguimiento', fr: 'Soutient le suivi' },
+
     'Frag einfach beim Termin nach': { en: 'Just ask at your appointment', ru: 'Просто спросите на приёме', it: 'Chiedi pure durante l’appuntamento', es: 'Pregunta durante tu cita', fr: 'Demandez simplement lors du rendez-vous' },
 
     // Kurs-Teaser

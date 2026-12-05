@@ -162,6 +162,13 @@
       fr: '<strong>Important :</strong> il ne s’agit pas d’un massage de détente, mais d’un travail ciblé des tissus profonds. Surtout après la première séance, des courbatures, une sensibilité à la pression ou des bleus sont possibles – ils disparaissent généralement en quelques jours.'
     },
 
+    // Zusatzleistungen
+    'Zusatzleistungen': { en: 'Add-ons', ru: 'Дополнительные услуги', it: 'Servizi aggiuntivi', es: 'Servicios adicionales', fr: 'Prestations complémentaires' },
+    'Zubuchbar zu jeder Behandlung': { en: 'Can be added to any treatment', ru: 'Можно добавить к любому сеансу', it: 'Aggiungibile a ogni trattamento', es: 'Se puede añadir a cualquier tratamiento', fr: 'À ajouter à chaque séance' },
+    'Glas-Schröpfen': { en: 'Glass cupping', ru: 'Баночный массаж', it: 'Coppettazione in vetro', es: 'Ventosas de vidrio', fr: 'Ventouses en verre' },
+    'Reizstrom': { en: 'Electrical stimulation', ru: 'Электростимуляция', it: 'Elettrostimolazione', es: 'Electroestimulación', fr: 'Électrostimulation' },
+    'Kinesio-Taping': { en: 'Kinesio taping', ru: 'Кинезиотейпирование', it: 'Kinesio taping', es: 'Kinesiotaping', fr: 'Kinesio taping' },
+
     // Schröpfen
     'Zusatzleistung': { en: 'Add-on', ru: 'Дополнительно', it: 'Servizio aggiuntivo', es: 'Servicio adicional', fr: 'En complément' },
     'vor Ort buchbar': { en: 'bookable on site', ru: 'можно заказать на месте', it: 'prenotabile in studio', es: 'reservable en la consulta', fr: 'réservable sur place' },

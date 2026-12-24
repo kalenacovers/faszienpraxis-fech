@@ -467,8 +467,10 @@ button.cert-card:active{scale:.99}
 .zert-stats > div:first-child{padding-left:0}
 .zert-stats > div:last-child{padding-right:0}
 .zert-stats > div + div{border-left:1px solid var(--line-2)}
-.zert-stats dt{font-family:var(--serif);font-size:clamp(40px,4.4cqw,72px);line-height:1}
+.zert-stats dt{font-family:var(--serif);font-size:clamp(40px,4.4cqw,72px);line-height:1;white-space:nowrap}
 .zert-stats dd{margin:6px 0 0;font-size:13px;color:var(--muted)}
+@container frame (min-width:1200px){.zert-stats{grid-column:2/-1}}
+@container frame (max-width:599px){.zert-stats{grid-template-columns:repeat(3,auto)}.zert-stats > div{padding-inline:10px}.zert-stats dt{font-size:clamp(30px,9.4cqw,40px)}}
 .certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
 .cert{text-decoration:none;color:var(--ink);cursor:zoom-in;display:flex;flex-direction:column;gap:16px;padding:12px 12px 22px;border-radius:24px;background:var(--tint);transition:background-color .25s}
 .cert:hover{background:var(--mist);color:var(--ink)}

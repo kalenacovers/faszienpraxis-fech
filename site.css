@@ -480,6 +480,14 @@ button.cert-card:active{scale:.99}
 .cert__meta{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:baseline;padding:0 8px}
 .cert__num{font-size:12px;color:var(--muted)}
 .cert__title{font-family:var(--serif);font-size:24px;line-height:1.15}
+.cert__note{display:block;padding:0 8px;font-size:14px;line-height:1.5;color:var(--muted);text-wrap:pretty}
+.cert__note strong,.lightbox__note strong{display:block;margin-bottom:4px;font-weight:600}
+.cert__note strong{color:var(--ink)}
+/* Die Karte mit Hinweistext (letzte von 8) darf länger sein, ohne ihre Nachbarn mitzuziehen: Zeilen je Spaltenzahl + 1fr-Restzeile */
+.certs-wrap{container:certs / inline-size}
+@container certs (min-width:612px){.cert--note{grid-row:span 2}.certs:has(.cert--note){grid-template-rows:repeat(4,auto) 1fr}}
+@container certs (min-width:924px){.certs:has(.cert--note){grid-template-rows:repeat(3,auto) 1fr}}
+@container certs (min-width:1236px){.certs:has(.cert--note){grid-template-rows:repeat(2,auto) 1fr}}
 .lightbox{max-width:none;max-height:none;width:100%;height:100%;margin:0;padding:clamp(16px,4vw,56px);border:0;background:transparent;color:var(--paper)}
 .lightbox[open]{display:flex;align-items:center;justify-content:center}
 .lightbox::backdrop{background:rgba(6,24,40,.86)}
@@ -497,6 +505,9 @@ body:has(.lightbox[open]){overflow:hidden}
 .protect img{display:block;pointer-events:none}
 .protect::after{content:"";position:absolute;inset:0}
 .lightbox__note{font-size:13px;color:var(--sky)}
+p.lightbox__note{margin:0;width:0;min-width:100%;font-size:14px;line-height:1.5}
+.lightbox:has(p.lightbox__note:not([hidden]))::backdrop{background:rgba(6,24,40,.97)}
+.lightbox:has(p.lightbox__note:not([hidden])) img{max-height:max(180px,min(62vh,100dvh - 345px))}
 
 /* ── Legal ───────────────────────────────────────────────── */
 .legal-head{display:flex;flex-direction:column;gap:22px}

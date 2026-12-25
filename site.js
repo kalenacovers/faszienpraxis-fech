@@ -64,6 +64,7 @@
   if (dialog && typeof dialog.showModal === 'function' && certs.length) {
     var lbImg = dialog.querySelector('img');
     var lbTitle = dialog.querySelector('.lightbox__title');
+    var lbNote = dialog.querySelector('.lightbox__note');
     var current = 0;
     var show = function (i) {
       current = (i + certs.length) % certs.length;
@@ -71,6 +72,11 @@
       lbImg.src = cert.getAttribute('href');
       lbImg.alt = cert.querySelector('img').alt;
       lbTitle.textContent = cert.querySelector('.cert__title').textContent;
+      if (lbNote) {
+        var note = cert.querySelector('.cert__note');
+        lbNote.innerHTML = note ? note.innerHTML : '';
+        lbNote.hidden = !note;
+      }
     };
     certs.forEach(function (cert, i) {
       cert.addEventListener('click', function (e) {

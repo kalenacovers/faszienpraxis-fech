@@ -87,7 +87,7 @@
           <p class="body">Klicken Sie auf das jeweilige Zertifikat, um es in voller Auflösung anzusehen.</p>
         </div>
       </div>
-      <div class="certs">
+      <div class="certs-wrap"><div class="certs">
         <a class="cert" href="assets/faszientherapeut.jpg" data-cert aria-label="Zertifikat Faszientherapeut und Sporttherapeut vergrößern">
           <span class="cert__img"><img src="assets/faszientherapeut.jpg" width="1200" height="1535" alt="Zertifikat: Faszientherapeut &amp; Sporttherapeut" loading="lazy"></span>
           <span class="cert__meta"><span class="cert__num">01 /</span><span class="cert__title">Faszientherapeut &amp; Sporttherapeut</span></span>
@@ -116,11 +116,12 @@
           <span class="cert__img"><img src="assets/bewegungstherapeut.jpg" width="1200" height="1535" alt="Zertifikat: Bewegungstherapeut" loading="lazy"></span>
           <span class="cert__meta"><span class="cert__num">07 /</span><span class="cert__title">Bewegungstherapeut</span></span>
         </a>
-        <a class="cert" href="assets/naturheilpraktiker-scholistico.jpg" data-cert aria-label="Zertifikat Naturheilpraktiker vergrößern">
+        <a class="cert cert--note" href="assets/naturheilpraktiker-scholistico.jpg" data-cert aria-label="Zertifikat Naturheilpraktiker vergrößern" aria-describedby="cert-note-08">
           <span class="cert__img"><img src="assets/naturheilpraktiker-scholistico.jpg" width="1200" height="1535" alt="Zertifikat: Naturheilpraktiker" loading="lazy"></span>
           <span class="cert__meta"><span class="cert__num">08 /</span><span class="cert__title">Naturheilpraktiker</span></span>
+          <span class="cert__note" id="cert-note-08"><strong>Fortbildung im Bereich Naturheilkunde</strong> Dieses Zertifikat dokumentiert eine erfolgreich abgeschlossene private Weiterbildung zur Erweiterung meiner naturheilkundlichen Fachkenntnisse. Die Bezeichnung „Naturheilpraktiker“ bezieht sich ausschließlich auf den Lehrgangstitel. Eine staatliche Heilpraktikererlaubnis liegt nicht vor.</span>
         </a>
-      </div>
+      </div></div>
     </section>
 
     <section class="card card--dark pad split-dark" style="--align:end">
@@ -147,6 +148,7 @@
           <button type="button" class="lightbox__close" data-close>Schließen</button>
         </span>
       </figcaption>
+      <p class="lightbox__note" hidden></p>
     </figure>
   </dialog>
 
